@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+
+        <img src="imagenes/logoOficial.png" alt="Logo" width="150" height="150">
+        <h1>Tienda de ropa online</h1>
+        <h3>Estilos que te acompaña todos los días</h3>
+
+    </header>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a>
+
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+
+
+
+        </ul>
+
+    </nav>
+
+    <main>
+        <section>
+
+            <video controls width="600" height="400" src="videos\VideoModaOtoño.mp4" type="video/mp4">
+                <track src="videos/subtitulos.vtt" kind="subtitles" srclang="es" label="Español" default>
+
+                Tu navegador no soporta video HTML5.
+
+            </video>
+
+
+
+        </section>
+        <form action="https://formspree.io/f/mpqnqrbk" method="post" autocomplete="on">
+            <label> nombre:<input type="text" name="nombre"> </label>
+            <h1> </h1>
+            <label> correo:<input type="email" name="correo Electronico"> </label>
+            <h1> </h1>
+            <textarea name="mensaje" rows="4" cols="50"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <table border="1">
+
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Mensaje</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Ana López</td>
+                    <td>ana@gmail.com</td>
+                    <td>Consulta sobre envíos</td>
+                    <td>Respondido</td>
+                </tr>
+
+
+                <tr>
+                    <td colspan="4">
+                        Mensajes pendientes de respuesta
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Lucía Gómez</td>
+                    <td>lucia@gmail.com</td>
+                    <td>Consulta sobre pagos</td>
+                    <td>Pendiente</td>
+                </tr>
+
+                <tr>
+                    <td>Juan Pérez</td>
+                    <td>juan@gmail.com</td>
+                    <td>Consulta de talles</td>
+                    <td>Pendiente</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+    </main>
+
+    <footer>
+
+        <a href="https://www.instagram.com" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://www.whatsapp.com" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+
+        <p>© 2026 Tienda de ropa online</p>
+    </footer>
+</body>
+
+</html>
